@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mahliyo uchun tabrik</title>
+<meta name="description" content="Mahliyo uchun zamonaviy va tabiat ruhidagi ezgu tilaklar.">
+<meta property="og:title" content="Mahliyo uchun tabrik">
+<meta property="og:description" content="Tabiatning sokinligi kabi — qalbga orom beradigan tilaklar.">
+<meta name="theme-color" content="#173d32">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 20% 15%,#476e59 0,transparent 32%),linear-gradient(135deg,#102b25,#244b3b 55%,#10251f);font-family:Georgia,serif;color:#f4f1df}
+.card{width:min(680px,100%);padding:clamp(28px,6vw,58px);text-align:center;border:1px solid #b6c7a566;border-radius:28px;background:#122c25d9;box-shadow:0 25px 80px #0006;position:relative;overflow:hidden}
+.leaf{font-size:54px;filter:drop-shadow(0 5px 14px #b5c99b55)}.eyebrow{letter-spacing:4px;text-transform:uppercase;color:#c0d2ae;font:12px Arial,sans-serif;margin:18px 0}
+h1{font-size:clamp(34px,7vw,58px);font-weight:normal;margin:12px 0;color:#f4efd9}
+.sub{font:15px/1.7 Arial,sans-serif;color:#c9d8c5;max-width:460px;margin:0 auto 30px}
+button{border:1px solid #d2d8b2;background:#d8dfbd;color:#1b382d;padding:14px 25px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:15px}
+.message{display:none;margin-top:30px;text-align:left;border-top:1px solid #b7c6a755;padding-top:24px;font:16px/1.9 Arial,sans-serif;color:#e8eddf}
+.message h2{text-align:center;font:normal 25px Georgia,serif;color:#e3e9c9}
+.message p{margin:14px 0}.author{text-align:center;margin-top:25px;color:#c7d6b8;font-style:italic}
+.show{display:block;animation:rise .8s ease}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.small{font:12px Arial,sans-serif;color:#a9bca7;margin-top:30px}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="leaf">❧</div>
+<div class="eyebrow">Ezgu tilaklar sahifasi</div>
+<h1>Mahliyo uchun</h1>
+<p class="sub">Tabiatning sokinligi kabi — qalbga orom beradigan tilaklar.</p>
+<button id="open" onclick="openWish()">Tilaklarni ochish</button>
+<section class="message" id="message">
+<h2>Mahliyo, bu tilaklar sen uchun</h2>
+<p>Avvalo, Alloh taolo hayot yo‘lingni xayrli, qalbingni xotirjam, qadamingni barakali qilsin. Har bir yangi kuning yaxshi imkoniyatlar va quvonchli xabarlar olib kelsin.</p>
+<p>O‘qishlaringda va oldingga qo‘ygan maqsadlaringda muvaffaqiyat yor bo‘lsin. Atrofingda samimiy insonlar, unutilmas xotiralar va qadrlashga arzigulik lahzalar ko‘p bo‘lsin.</p>
+<p>Sog‘lik, sabr, shukr va ko‘ngil xotirjamligi doimo hamrohing bo‘lsin. Orzularing ezgu natijalarga aylansin, qilgan harakatlaring o‘z samarasini bersin.</p>
+<p>Alloh seni O‘z panohida asrasin, ikki dunyo saodatini nasib etsin. Har bir kuningda yaxshilik, hayotingda fayz-u baraka ko‘paysin.</p>
+<p style="text-align:center">Ezgu niyatlaring ijobat bo‘lsin. Omin. 🤍</p>
+<div class="author">Muallif: Muhammadqodir</div>
+</section>
+<div class="small">Yaxshi niyatlar — eng chiroyli sovg‘a.</div>
+</main>
+<script>
+function openWish(){document.getElementById('message').classList.add('show');document.getElementById('open').style.display='none'}
+</script>
+</body>
+</html>
